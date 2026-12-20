@@ -1,0 +1,6 @@
+case_id,beam_type,load_type,span_m,load_magnitude,load_unit,ra_kn,rb_kn,max_v_kn,max_m_knm,notes
+REF-01,simply_supported,full_span_udl,6.0,10.0,kN/m,30.0,30.0,30.0,45.0,Textbook standard case
+REF-02,simply_supported,central_point_load,6.0,20.0,kN,10.0,10.0,10.0,30.0,Central point load
+REF-03,cantilever,full_span_udl,4.0,10.0,kN/m,40.0,0.0,40.0,80.0,Cantilever UDL
+REF-04,cantilever,free_end_point_load,4.0,12.0,kN,12.0,0.0,12.0,48.0,Cantilever point load
+

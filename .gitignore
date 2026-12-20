@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.enc
+*.key
+*.pem
+secrets.*
+.venv/
+*.zip
+*.docx
+docs/
+
+

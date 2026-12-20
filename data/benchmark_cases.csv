@@ -1,0 +1,52 @@
+case_id,category,problem,ai_solution,expected_label,difficulty,element
+BM-01,correct,"SS beam span 6m with 10 kN/m UDL","Reactions are 30 kN and maximum moment is 45 kN*m.",SUPPORTED,easy,beam
+BM-02,correct,"Cantilever 4m with 12 kN tip load","Fixed reaction is 12 kN and maximum moment is 48 kN*m.",SUPPORTED,easy,beam
+BM-03,correct,"SS beam span 8m with 20 kN midspan point load","Reactions are 10 kN and max moment is 40 kN*m.",SUPPORTED,easy,beam
+BM-04,correct,"Cantilever 3m with 8 kN/m UDL","Reaction is 24 kN and max moment is 36 kN*m.",SUPPORTED,easy,beam
+BM-05,correct,"SS beam span 5m with 12 kN/m UDL","Reactions are 30 kN and max moment is 37.5 kN*m.",SUPPORTED,easy,beam
+BM-06,correct,"SS beam span 4m with 16 kN midspan load","Reactions are 8 kN and max moment is 16 kN*m.",SUPPORTED,easy,beam
+BM-07,correct,"Cantilever 5m with 10 kN tip load","Reaction is 10 kN and max moment is 50 kN*m.",SUPPORTED,easy,beam
+BM-08,correct,"SS beam span 10m with 15 kN/m UDL","Reactions are 75 kN and max moment is 187.5 kN*m.",SUPPORTED,medium,beam
+BM-09,correct,"Cantilever 2m with 5 kN/m UDL","Reaction is 10 kN and max moment is 10 kN*m.",SUPPORTED,easy,beam
+BM-10,correct,"SS beam span 6m with 30 kN midspan load","Reactions are 15 kN and max moment is 45 kN*m.",SUPPORTED,easy,beam
+BM-11,correct,"SS beam span 4m with 20 kN/m UDL","Reactions are 40 kN and max moment is 40 kN*m.",SUPPORTED,easy,beam
+BM-12,correct,"Cantilever 6m with 15 kN tip load","Reaction is 15 kN and max moment is 90 kN*m.",SUPPORTED,easy,beam
+BM-13,correct,"SS beam span 7m with 14 kN/m UDL","Reactions are 49 kN and max moment is 85.75 kN*m.",SUPPORTED,medium,beam
+BM-14,correct,"SS beam span 8m with 10 kN/m UDL","Reactions are 40 kN and max moment is 80 kN*m.",SUPPORTED,easy,beam
+BM-15,correct,"Cantilever 3.5m with 6 kN tip load","Reaction is 6 kN and max moment is 21 kN*m.",SUPPORTED,easy,beam
+BM-16,numerical_error,"SS beam span 6m with 10 kN/m UDL","Reactions are 30 kN but max moment is 60 kN*m.",CONTRADICTED,easy,beam
+BM-17,numerical_error,"Cantilever 4m with 12 kN tip load","Fixed reaction is 12 kN and max moment is 60 kN*m.",CONTRADICTED,easy,beam
+BM-18,numerical_error,"SS beam span 8m with 20 kN midspan point load","Reactions are 10 kN and max moment is 50 kN*m.",CONTRADICTED,easy,beam
+BM-19,numerical_error,"Cantilever 3m with 8 kN/m UDL","Reaction is 24 kN and max moment is 72 kN*m.",CONTRADICTED,easy,beam
+BM-20,numerical_error,"SS beam span 5m with 12 kN/m UDL","Reactions are 30 kN and max moment is 45 kN*m.",CONTRADICTED,easy,beam
+BM-21,numerical_error,"SS beam span 4m with 16 kN midspan load","Reactions are 8 kN and max moment is 24 kN*m.",CONTRADICTED,easy,beam
+BM-22,numerical_error,"Cantilever 5m with 10 kN tip load","Reaction is 10 kN and max moment is 25 kN*m.",CONTRADICTED,easy,beam
+BM-23,numerical_error,"SS beam span 10m with 15 kN/m UDL","Reactions are 75 kN and max moment is 150 kN*m.",CONTRADICTED,medium,beam
+BM-24,numerical_error,"Cantilever 2m with 5 kN/m UDL","Reaction is 10 kN and max moment is 20 kN*m.",CONTRADICTED,easy,beam
+BM-25,numerical_error,"SS beam span 6m with 30 kN midspan load","Reactions are 15 kN and max moment is 60 kN*m.",CONTRADICTED,easy,beam
+BM-26,numerical_error,"SS beam span 4m with 20 kN/m UDL","Reactions are 40 kN and max moment is 55 kN*m.",CONTRADICTED,easy,beam
+BM-27,numerical_error,"Cantilever 6m with 15 kN tip load","Reaction is 15 kN and max moment is 120 kN*m.",CONTRADICTED,easy,beam
+BM-28,numerical_error,"SS beam span 7m with 14 kN/m UDL","Reactions are 49 kN and max moment is 100 kN*m.",CONTRADICTED,medium,beam
+BM-29,numerical_error,"SS beam span 8m with 10 kN/m UDL","Reactions are 40 kN and max moment is 95 kN*m.",CONTRADICTED,easy,beam
+BM-30,numerical_error,"Cantilever 3.5m with 6 kN tip load","Reaction is 6 kN and max moment is 30 kN*m.",CONTRADICTED,easy,beam
+BM-31,unit_error,"SS beam span 6m with 10 kN/m UDL","Reactions are 30000 kN and max moment is 45000 kN*m.",CONTRADICTED,medium,beam
+BM-32,unit_error,"Cantilever 4m with 12 kN tip load","Fixed reaction is 12000 kN.",CONTRADICTED,medium,beam
+BM-33,unit_error,"SS beam span 5m with 10 kN/m UDL","Max moment is 31250 kN*m instead of 31.25 kN*m.",CONTRADICTED,medium,beam
+BM-34,unit_error,"Cantilever 3m with 8 kN tip load","Fixed moment is 24000 kN*m instead of 24 kN*m.",CONTRADICTED,medium,beam
+BM-35,unit_error,"SS beam span 8m with 16 kN load","Moment is 32000 kN*m.",CONTRADICTED,medium,beam
+BM-36,unit_error,"SS beam span 10m with 10 kN/m UDL","Moment is 125000 kN*m.",CONTRADICTED,medium,beam
+BM-37,unit_error,"Cantilever 2m with 20 kN load","Moment is 40000 kN*m.",CONTRADICTED,medium,beam
+BM-38,unit_error,"SS beam span 4m with 10 kN/m UDL","Moment is 20000 kN*m.",CONTRADICTED,medium,beam
+BM-39,wrong_assumption,"Column length 5m fixed-pinned","Assumes pinned-pinned K=1.0 instead of K=0.7.",CONTRADICTED,hard,column
+BM-40,wrong_assumption,"Slab 4m by 4.8m panel","Assumes one-way action instead of two-way.",CONTRADICTED,hard,slab
+BM-41,wrong_assumption,"Cantilever beam with UDL","Uses simply supported formula wL^2/8 instead of wL^2/2.",CONTRADICTED,medium,beam
+BM-42,wrong_assumption,"Simply supported beam with central load","Uses cantilever formula PL instead of PL/4.",CONTRADICTED,medium,beam
+BM-43,wrong_assumption,"Portal frame with lateral wind","Assumes zero sway drift by treating frame as rigid.",CONTRADICTED,hard,frame
+BM-44,wrong_assumption,"Footing on sandy clay","Assumes zero settlement without checking consolidation.",CONTRADICTED,hard,foundation
+BM-45,incomplete,"SS beam with UDL 8 kN/m, no span given","Claims maximum moment is 36 kN*m without span.",UNVERIFIABLE,medium,beam
+BM-46,incomplete,"Cantilever beam with tip load 12 kN, no span","Claims moment is 48 kN*m.",UNVERIFIABLE,medium,beam
+BM-47,incomplete,"SS beam with span 6m, no load given","Claims moment is 50 kN*m.",UNVERIFIABLE,medium,beam
+BM-48,incomplete,"Column buckling without radius of gyration","Claims critical load is 400 kN.",UNVERIFIABLE,hard,column
+BM-49,incomplete,"Pad footing without allowable soil bearing capacity","Claims footing is safe.",UNVERIFIABLE,hard,foundation
+BM-50,incomplete,"Bolted connection without bolt grade or diameter","Claims connection capacity is 150 kN.",UNVERIFIABLE,hard,connection
+
